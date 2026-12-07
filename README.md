@@ -1,3 +1,6 @@
+<img width="2752" height="1536" alt="EDR_to_SOAR_Pipeline_Architecture" src="https://github.com/user-attachments/assets/7fffcd18-792c-432c-aa86-457f312468b5" />
+
+
 # EDR: Endpoint-to-Response Detection Pipeline
 
 A local lab for practicing the flow from Windows endpoint telemetry to SIEM detection and SOAR response. Docker Compose runs Wazuh Manager, Elasticsearch, Kibana, and Shuffle; the Windows Wazuh Agent runs separately on the endpoint.
